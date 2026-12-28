@@ -1,0 +1,38 @@
+{
+  "models": [
+    {
+      "id": "kitten-nano-int8",
+      "version": "1",
+      "url": "https://github.com/votuandi/listening-studio-models/releases/download/kitten-nano-int8-1/kitten-nano-int8-1.zip",
+      "sha256": "d4701ae1fe8dd0a117eb0e50328aa5923230397c2c1f2c3fef767a9fe11714d9",
+      "size": 23636224,
+      "unpacked_size": 27660100,
+      "voices": [
+        {
+          "id": "expr-voice-2-m"
+        },
+        {
+          "id": "expr-voice-2-f"
+        },
+        {
+          "id": "expr-voice-3-m"
+        },
+        {
+          "id": "expr-voice-3-f"
+        },
+        {
+          "id": "expr-voice-4-m"
+        },
+        {
+          "id": "expr-voice-4-f"
+        },
+        {
+          "id": "expr-voice-5-m"
+        },
+        {
+          "id": "expr-voice-5-f"
+        }
+      ]
+    }
+  ]
+}
