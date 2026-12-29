@@ -1,6 +1,46 @@
 {
   "models": [
     {
+      "id": "kokoro-82m-int8",
+      "version": "1",
+      "url": "https://github.com/votuandi/listening-studio-models/releases/download/kokoro-82m-int8-1/kokoro-82m-int8-1.zip",
+      "sha256": "cf9dac4b12a3d5c11a39cfe9e0628b5759c565431d4e264394682810cf4cfeb3",
+      "size": 114242129,
+      "unpacked_size": 142473540,
+      "voices": [
+        {
+          "id": "af_heart"
+        },
+        {
+          "id": "af_bella"
+        },
+        {
+          "id": "af_sarah"
+        },
+        {
+          "id": "am_michael"
+        },
+        {
+          "id": "am_fenrir"
+        },
+        {
+          "id": "am_puck"
+        },
+        {
+          "id": "bf_emma"
+        },
+        {
+          "id": "bf_isabella"
+        },
+        {
+          "id": "bm_george"
+        },
+        {
+          "id": "bm_fable"
+        }
+      ]
+    },
+    {
       "id": "kitten-nano-int8",
       "version": "1",
       "url": "https://github.com/votuandi/listening-studio-models/releases/download/kitten-nano-int8-1/kitten-nano-int8-1.zip",
